@@ -6,7 +6,7 @@ Avi - Electric Fields, Graphs,
 
 Chaim - Sin/Cos Slopes; Cycloid ;Radians/circle; cycloid and radians??;Energy equilibria; Angular motion with arrows (vectors).
 
-Cassandra - Box on Ramp
+Cassandra - Box on Ramp, Responsivifying Visualizing Averages and Trig Circle
 
 Bracha - Bouncing Ball
 
