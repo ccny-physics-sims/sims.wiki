@@ -2,7 +2,7 @@ James - Bouncing, Mover
 
 Ryan - Terminal Velocity, Box on Ramp
 
-Avi - Electric Fields, Graphs, 
+Avi - Electric Fields, Graphs, wheels, (maybe pulley system (mass system))
 
 Chaim - Sin/Cos Slopes; Cycloid ;Radians/circle; cycloid and radians??;Energy equilibria; Angular motion with arrows (vectors).
 
