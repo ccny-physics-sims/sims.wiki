@@ -16,7 +16,7 @@ Leon - Specific Heat~,Elevator, Colors, CSS
 
 Simon - 
 
-Adrian - 
+Adrian - Spring Parameters(done), Graph Prediction(in progress), VR/Oculus(just starting)
 
 Chris - 
 
