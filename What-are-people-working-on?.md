@@ -1,6 +1,6 @@
 James - Bouncing, Mover
 
-Ryan - Terminal Velocity, Box on Ramp
+Ryan - Terminal Velocity, Box on Ramp, Torque on Wrench
 
 Avi - Electric Fields, Graphs, wheels, (maybe pulley system (mass system))
 
