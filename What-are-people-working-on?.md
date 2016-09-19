@@ -8,16 +8,16 @@ Chaim - Sin/Cos Slopes; Cycloid ;Radians/circle; cycloid and radians??;Energy eq
 
 Cassandra - Box on Ramp, Responsivifying Visualizing Averages and Trig Circle
 
-Bracha - Bouncing Ball
+Bracha - 
 
-Rachel - Orbiting Planet
+Rachel - 
 
 Leon - Specific Heat~,Elevator, Colors, CSS
 
-Simon - Oculus, Lissajous
+Simon - 
 
-Adrian - Spring, Graph 
+Adrian - 
 
-Chris - Quantum?
+Chris - 
 
-Blake - Projectile?
+Blake - 
