@@ -18,6 +18,6 @@ Simon -
 
 Adrian - Spring Parameters(done), Graph Prediction(in progress), VR/Oculus(just starting)
 
-Chris - 
+Chris - Vectors in 3D, Resonance
 
 Blake - 
