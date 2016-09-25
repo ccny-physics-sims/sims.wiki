@@ -10,7 +10,7 @@ Cassandra - Box on Ramp, Responsivifying Visualizing Averages and Trig Circle
 
 Bracha - 
 
-Rachel - 
+Rachel - rotations on solar system with rotating vector
 
 Leon - Specific Heat~,Elevator, Colors, CSS
 
