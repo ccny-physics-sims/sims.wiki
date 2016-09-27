@@ -6,7 +6,7 @@ Avi - Electric Fields, Graphs, wheels, (maybe pulley system (mass system))
 
 Chaim - Sin/Cos Slopes; Cycloid ;Radians/circle; cycloid and radians??;Energy equilibria; Angular motion with arrows (vectors).
 
-Cassandra - Box on Ramp, Responsivifying Visualizing Averages and Trig Circle
+Cassandra - Box on Ramp, Capacitor, Logic Gates
 
 Bracha - 
 
