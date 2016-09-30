@@ -20,4 +20,4 @@ Adrian - Spring Parameters(done), Graph Prediction(in progress), VR/Oculus(just 
 
 Chris - Vectors in 3D, Resonance
 
-Blake - 
+Blake - Geometric optics (ray diagrams)
