@@ -8,7 +8,7 @@ Chaim - Sin/Cos Slopes; Cycloid ;Radians/circle; cycloid and radians??;Energy eq
 
 Cassandra - Box on Ramp, Diffusion/Osmosis, Capacitor, Logic Gates
 
-Bracha - 
+Bracha - bouncing ball with bar graphs for displacement/velocity/acceleration and possibly energy graphs as well
 
 Rachel - rotations on solar system with rotating vector
 
