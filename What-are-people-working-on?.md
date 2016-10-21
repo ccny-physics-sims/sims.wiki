@@ -14,7 +14,7 @@ Rachel - rotations on solar system with rotating vector
 
 Leon - Heat Equilibrium, Specific Heat~,Elevator, Colors, CSS
 
-Simon - 
+Simon - VR/Oculus, Monochord(Harmonics)
 
 Adrian - Spring Parameters(done), Graph Prediction(in progress), VR/Oculus(just starting)
 
