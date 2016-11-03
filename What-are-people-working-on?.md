@@ -12,7 +12,7 @@ Bracha - bouncing ball with bar graphs for displacement/velocity/acceleration an
 
 Rachel - rotations on solar system with rotating vector
 
-Leon - Heat Equilibrium, Specific Heat~,Elevator, Colors, CSS
+Leon - Elastic and Inelastic Collisions, Heat Equilibrium, Specific Heat~,Elevator, Colors, CSS
 
 Simon - VR/Oculus, Monochord(Harmonics)
 
